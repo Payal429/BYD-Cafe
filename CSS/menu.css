@@ -1,0 +1,87 @@
+.menu-background{
+    background-color: #f6e9da; 
+    padding: 20px; 
+    margin: 0;
+}
+
+/* Menu section styling */
+#menu {
+    padding: 25px; /* Adds padding inside the menu section */
+    background-color: #f4ece2; /* Sets background color */
+    border: 4px dashed #4f4138 ; 
+    border-radius: 8px; /* Rounds the corners of the menu section */
+    max-width: 900px; /* Sets a maximum width for the menu section */
+    margin: 0 auto; /* Centers the section horizontally with margin at the top and bottom */
+}
+.menu-background h2{
+    font-family: 'Tenor Sans'; /* Sets the font for the heading */
+    font-size: 35px; /* Sets the font size for the heading */
+    text-align: center;
+}
+/* Tab styles for menu categories (e.g., Drinks, Mains, Desserts) */
+.menu-tabs {
+    display: flex; /* Uses flexbox layout for the tabs */
+    justify-content: center; /* Centers the tabs */
+    margin-bottom: 20px; /* Adds margin below the tabs */
+}
+
+.menu-tabs .tab {
+    padding: 15px 30px; /* Adds padding inside each tab */
+    background-color: #ebd4da; /* Sets background color for tabs */
+    color: #4f4138; /* Sets text color */
+    border: none; /* Removes default border */
+    cursor: pointer; /* Changes cursor to pointer on hover */
+    border-radius: 4px; /* Rounds the corners of the tabs */
+    margin: 0 5px; /* Adds margin between tabs */
+    font-family: Tenor Sans;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Active tab styling */
+.menu-tabs .tab.active {
+    background-color: #c4b3dd; /* Sets background color for the active tab */
+}
+
+/* Menu content styling */
+.menu-content {
+    display: none; /* Hides content by default */
+}
+
+.menu-content.active {
+    display: block; /* Shows content for the active tab */
+}
+
+/* Individual menu item styling */
+.menu-item {
+    display: flex; /* Uses flexbox layout */
+    padding: 15px 0; /* Adds padding above and below each item */
+    border-bottom: 1px solid #eee; /* Adds a light border below each item */
+}
+
+/* Price styling */
+.price {
+    color: #4f4138; /* Sets the text color for the price */
+    font-size: 18px; /* Sets the font size for the price */
+    font-weight: bold; /* Makes the price text bold */
+    flex-shrink: 0; /* Prevents the price from shrinking */
+    font-family: Inconsolata;
+}
+
+/* Menu item details styling */
+.item-details {
+    flex: 1; /* Allows the item details to take up remaining space */
+    /*margin-left: 10px;  Adds margin to the left of the details */
+    font-family: Inconsolata;
+}
+
+.item-details h3 {
+    margin: 0 0 5px; /* Removes margin at the top and adds a small margin at the bottom */
+    font-size: 20px; /* Sets the font size for the item name */
+}
+
+.item-details p {
+    margin: 0; /* Removes margin */
+    color: #777; /* Sets a grey color for the description */
+    font-family: Inconsolata;
+}

@@ -1,0 +1,378 @@
+<!-- Payal.S.Morar -->
+<!-- Student Number: 23301266 -->
+<!-- Date: 2021-09-24 -->
+<!-- Home Page -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BYD Café | Homepage</title>
+    <link rel="icon" href="../Images/coffeeIcon.png" type="image/icon type">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/menu.css">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inconsolata">
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/louis-george-cafe">
+    <link rel="stylesheet" href='https://fonts.googleapis.com/css?family=Tenor Sans'>
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/coco-gothic">
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/futura-std-4">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- Meta description for SEO -->
+    <meta name="description"
+        content="BYD Café in Bellville offers affordable coffee, refreshments, and versatile workspace solutions for students, professionals, and the local community.">
+
+    <!-- Meta keywords for SEO -->
+    <meta name="keywords"
+        content="BYD Café, Brew Your Day, Bellville Café, Coffee, Workspace Solutions, Affordable Refreshments, Study Space, Private Workspace, Free Wi-Fi, Café Specials">
+</head>
+
+<body>
+    <!-- Header section containing the logo and navigation -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <!-- BYD Café Logo -->
+                <img src="../Images/Logo.png" alt="BYD Café Logo">
+                <h1>Brew Your Day Café</h1>
+            </div>
+            <div class="header-content">
+                <!-- Navigation Menu -->
+                <nav>
+                    <ul>
+                        <li><a href="../HTML/index.html">Home <span><i class="fa fa-home"></i></span></a></li>
+                        <li><a href="../HTML/Product.html">Products <span><i class="fa fa-coffee"></i></span></a></li>
+                        <li><a href="../HTML/service.html">Services <span><i class="fa fa-briefcase"></i></span></a>
+                        </li>
+                        <li><a href="../HTML/Contact.html">Contact <span><i class="fa fa-envelope"></i></span></a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Banner section -->
+        <section class="header-banner">
+        </section>
+
+         <!-- About Us section -->
+        <section id="about" class="section">
+            <img src="../Images/download (1).jpeg" alt="">
+            <div class="about-text">
+                <h2>About Us</h2>
+                <p>
+                    BYD in Bellville is a café that combines affordable refreshments with versatile workspace solutions,
+                    creating an inspiring environment for students, professionals, and the local community. Our mission
+                    is to offer a welcoming space where people can work, study, or relax, with quality coffee and
+                    flexible
+                    workspaces that cater to the modern mobile lifestyle.
+                </p>
+            </div>
+        </section>
+
+        <!-- Café Specials and Menu Section -->
+        <div class="menu-background">
+            <h2>Our Café Specials</h2>
+            <section id="menu" class="section">
+                <div class="menu-tabs">
+                    <!-- Buttons to switch between menu categories -->
+                    <button class="tab active" onclick="showMenu('drinks')">DRINKS</button>
+                    <button class="tab" onclick="showMenu('mains')">MAINS</button>
+                    <button class="tab" onclick="showMenu('desserts')">DESSERTS</button>
+                </div>
+                
+                <!-- Drinks Menu -->
+                <div id="drinks" class="menu-content active">
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Lavender Lemonade</h3>
+                            <p>Lemonade with a hint of lavender for a floral twist.</p>
+                        </div>
+                        <span class="price">R28</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Matcha Iced Tea</h3>
+                            <p>Refreshing iced green tea with a touch of matcha.</p>
+                        </div>
+                        <span class="price">R32</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Strawberry Mint Cooler</h3>
+                            <p>A cool blend of strawberries, mint, and Lemonade.</p>
+                        </div>
+                        <span class="price">R30</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Peach Iced Tea </h3>
+                            <p>Chilled black tea infused with sweet peach flavor.</p>
+                        </div>
+                        <span class="price">R30</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Pineapple Mint Cooler</h3>
+                            <p>Pineapple juice mixed with fresh mint and Lemonade.</p>
+                        </div>
+                        <span class="price">R30</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Mango Passion Smoothie</h3>
+                            <p>A tropical blend of mango, passion fruit, and yogurt.</p>
+                        </div>
+                        <span class="price">R35</span>
+                    </div>
+                </div>
+
+                <!-- Mains Menu -->
+                <div id="mains" class="menu-content">
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Chicken Caesar Wrap</h3>
+                            <p>Grilled chicken, romaine, parmesan, and Caesar dressing in a wrap.</p>
+                        </div>
+                        <span class="price">R60</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Chicken Pesto Pasta </h3>
+                            <p>Pasta with grilled chicken, pesto sauce, and cherry tomatoes.</p>
+                        </div>
+                        <span class="price">R70</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Grilled Veggie Quesadilla</h3>
+                            <p>A tortilla filled with grilled veggies and melted cheese.</p>
+                        </div>
+                        <span class="price">R50</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Greek Salad with Grilled Chicken</h3>
+                            <p>Fresh greens, olives, feta, cucumbers, and grilled chicken with Greek dressing.</p>
+                        </div>
+                        <span class="price">R65</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Chicken Alfredo Pasta</h3>
+                            <p>Pasta in a creamy Alfredo sauce with grilled chicken.</p>
+                        </div>
+                        <span class="price">R70</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Caprese Panini</h3>
+                            <p>Mozzarella, tomatoes, basil, and balsamic glaze on ciabatta.</p>
+                        </div>
+                        <span class="price">R55</span>
+                    </div>
+                </div>
+
+                <!-- Desserts Menu -->
+                <div id="desserts" class="menu-content">
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Raspberry Lemon Tart </h3>
+                            <p>A tangy lemon tart with raspberry coulis.</p>
+                        </div>
+                        <span class="price">R40</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Berry Pavlova</h3>
+                            <p>A crisp meringue topped with fresh berries and whipped cream.</p>
+                        </div>
+                        <span class="price">R42</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Lavender Shortbread Cookies</h3>
+                            <p>Buttery shortbread cookies infused with lavender.</p>
+                        </div>
+                        <span class="price">R28</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Chocolate Fondant</h3>
+                            <p>Molten chocolate cake served with vanilla ice cream.</p>
+                        </div>
+                        <span class="price">R45</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Mango Sorbet</h3>
+                            <p>A refreshing, dairy-free mango sorbet.</p>
+                        </div>
+                        <span class="price">R25</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+         <!-- Reservation Form Section -->
+        <div class="reservation-form">
+            <form id="reservationForm">
+                <!-- Reservation form inputs for name, phone, date, and number of people -->
+                <div class="form-group-reservation">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Your name" required>
+                </div>
+                <div class="form-group-reservation">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" placeholder="Your phone number" required>
+                </div>
+                <div class="form-group-reservation">
+                    <label for="date">Date</label>
+                    <input type="date" id="date" required>
+                </div>
+                <div class="form-group-reservation">
+                    <label for="people">No. of People</label>
+                    <select id="people" required>
+                        <option value="0" selected>0</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                    </select>
+                </div>
+                <div class="form-group-reservation">
+                    <button type="submit">Check Availability</button>
+                </div>
+            </form>
+        </div>
+
+         <!-- Services Section -->
+        <section id="services" class="section">
+            <div class="service-text">
+                <h2>Services</h2>
+                <p>
+                    Explore the various services we offer, including private workspaces, free Wi-Fi, and more. BYD
+                    offers more than just
+                    coffee and food—we provide a range of services designed to meet the needs of our diverse customer
+                    base.
+                    Whether you're here to work, study, or simply relax, we have something to offer.
+                </p>
+                <!-- Mini service images -->
+                <div class="mini-pictures">
+                    <img src="../Images/download (2).jpeg" alt="Service 1">
+                    <img src="../Images/download (3).jpeg" alt="Service 2">
+                    <img src="../Images/download (9).jpeg" alt="Service 3">
+                </div>
+            </div>
+            <!-- Main Service Image -->
+            <img src="../Images/download (4).jpeg" alt="Main Service Image">
+        </section>
+
+        <section class="banner">
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <!-- Footer logo -->
+            <div class="footer-logo">
+                <img src="../Images/Logo.png" alt="BYD Café Logo">
+            </div>
+            <!-- Footer logo -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../HTML/index.html">Home</a></li>
+                    <li><a href="../HTML/Product.html">Products</a></li>
+                    <li><a href="../HTML/service.html">Services</a></li>
+                    <li><a href="../HTML/Contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <!-- Contact Section -->
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>123 Brew St, Bellville, SA</p>
+                <p>Email: <a href="mailto:info@bydcafe.co.za">info@bydcafe.co.za</a></p>
+                <p>Phone: <a href="tel:+27123456789">+27 12 345 6789</a></p>
+            </div>
+            <div class="footer-social-media">
+                <h3>Follow Us</h3>
+                <a href="#" class="fa fa-facebook" aria-label="Facebook"></a>
+                <a href="#" class="fa fa-twitter" aria-label="Twitter"></a>
+                <a href="#" class="fa fa-instagram" aria-label="Instagram"></a>
+                <a href="#" class="fa fa-linkedin" aria-label="LinkedIn"></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 BYD Café. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+<script>
+    // Menu JavaScript code
+    function showMenu(menuType) {
+        const tabs = document.querySelectorAll('.tab');
+        const contents = document.querySelectorAll('.menu-content');
+
+        // Loop through the tabs and mark the active one
+        tabs.forEach(tab => {
+            if (tab.textContent.toUpperCase() === menuType.toUpperCase()) {
+                tab.classList.add('active');
+            } else {
+                tab.classList.remove('active');
+            }
+        });
+
+        // Loop through the content sections and show the active one
+        contents.forEach(content => {
+            if (content.id === menuType.toLowerCase()) {
+                content.classList.add('active');
+            } else {
+                content.classList.remove('active');
+            }
+        });
+    }
+
+    // Initially show the "DRINKS" tab when the DOM is loaded
+    document.addEventListener('DOMContentLoaded', () => {
+        showMenu('drinks');
+    });
+
+    // Function to check availability
+    function checkAvailability(event) {
+        event.preventDefault(); // Prevents form from refreshing the page
+
+        // Simulate availability check with a random boolean
+        const isAvailable = Math.random() >= 0.5; // Randomize availability
+
+        // Grab the number of people and the selected date
+        const date = document.getElementById('date').value;
+        const people = document.getElementById('people').value;
+
+        // Check if the number of people and date are valid
+        if (date && people > 0) {
+            if (isAvailable) {
+                alert("Great news! We have available slots for " + people + " people on " + date + ".");
+            } else {
+                alert("Sorry, we are fully booked on " + date + " for " + people + " people.");
+            }
+            // Clear the form after checking availability
+            document.getElementById('reservationForm').reset();
+        } else {
+            alert("Please select a valid date and number of people.");
+        }
+    }
+
+    // Add event listener to the reservation form to check availability
+    document.getElementById('reservationForm').addEventListener('submit', checkAvailability);
+
+</script>
+
+</html>

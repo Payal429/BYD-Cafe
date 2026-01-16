@@ -1,0 +1,391 @@
+<!-- Payal.S.Morar -->
+<!-- Student Number: 23301266 -->
+<!-- Date: 2021-09-24 -->
+<!-- 2. Additional Page -->
+<!-- 4. One Page Newsletter -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BYD Café Newsletter</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inconsolata">
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/louis-george-cafe">
+    <link rel="stylesheet" href='https://fonts.googleapis.com/css?family=Tenor Sans'>
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/coco-gothic">
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/futura-std-4">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        /* General Styling */
+        body {
+            /* background-image: url('../Images/cup-coffee-table-front-street-with-city-lights-background.jpg'); */
+            font-family: 'Arial', sans-serif;
+            background-color: #c4b3dd;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Newsletter Container */
+        /* General styling for the newsletter container */
+        .newsletter {
+            background-color: #f8f8f8;
+            border: 2px solid #c4bd97;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            max-width: 1200px;
+            margin: 20px auto;
+            font-family: 'Louis George Café', sans-serif;
+            color: #404040;
+        }
+
+        /* Header */
+        /* Header styling */
+        .header {
+            text-align: center;
+            font-family: 'Tenor Sans';
+        }
+
+        .header img {
+            width: 15%;
+            height: auto;
+        }
+
+        .header h2 {
+            font-family: 'Tenor Sans';
+            /* Sets the font for the heading */
+            font-size: 30px;
+            /* Sets the font size for the heading */
+            color: #2c0707;
+            /* Darker color for the title */
+            margin: 0;
+        }
+
+        .banner {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        /* Intro section styling */
+        .intro {
+            text-align: center;
+            padding: 20px;
+            font-family: Louis George Café;
+            /* Sets the font for the paragraph text */
+        }
+
+        .intro p {
+            font-family: Louis George Café;
+            /* Sets the font for the paragraph text */
+            font-size: 18px;
+            /* Sets the font size for the paragraph text */
+            margin: 0;
+            margin-bottom: 5px;
+        }
+
+        .featured-image {
+            width: 50%;
+            height: auto;
+            border-radius: 10px;
+            border: 5px solid #7a6a53;
+        }
+
+        /* Flexbox Layout for Updates and News */
+        .info-sections {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .updates,
+        .news {
+            flex: 1;
+            margin-bottom: 10px;
+            background-color: #fff9f2;
+            /* Light background for contrast */
+            border: 2px solid #f4e6d4;
+            /* Soft border color */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin: 10px;
+        }
+
+        .updates h3,
+        .news h3 {
+            font-family: 'Tenor Sans';
+            /* Sets the font for the heading */
+            font-size: 24px;
+            color: #7a6a53;
+            text-align: center;
+        }
+
+        .updates ul,
+        .news ul {
+            font-family: Louis George Café;
+            /* Sets the font for the paragraph text */
+            font-size: 18px;
+            /* Sets the font size for the paragraph text */
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+            text-align: left;
+        }
+
+        .updates li,
+        .news li {
+            font-size: 18px;
+            padding: 10px;
+            margin: 10px 0;
+            border-bottom: 1px solid #c4bd97;
+        }
+
+        /* Responsive Layout */
+        @media (max-width: 768px) {
+            .info-sections {
+                flex-direction: column;
+            }
+        }
+
+        /* Featured Menu styling */
+        .featured-menu h3 {
+            font-family: 'Tenor Sans';
+            /* Sets the font for the heading */
+            font-size: 24px;
+            /* Sets the font size for the heading */
+            color: #7a6a53;
+            text-align: center;
+        }
+
+        .featured-menu {
+            padding: 20px;
+            margin-bottom: 10px;
+            background-color: #fff9f2;
+            /* Light background for contrast */
+            border: 2px solid #f4e6d4;
+            /* Soft border color */
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            /* Adds a subtle shadow */
+            text-align: center;
+            font-family: 'Louis George Café', sans-serif;
+        }
+
+        .featured-menu h4 {
+            font-family: 'Tenor Sans';
+            /* Sets the font for the heading */
+            color: #4f4138;
+            margin: 0;
+        }
+
+        .featured-menu ul {
+            font-family: Louis George Café;
+            /* Sets the font for the paragraph text */
+            font-size: 18px;
+            /* Sets the font size for the paragraph text */
+            list-style: none;
+            padding: 0;
+        }
+
+        .featured-menu li {
+            font-size: 18px;
+            padding: 10px;
+            margin: 10px 0;
+            border-bottom: 1px solid #c4bd97;
+        }
+
+        .menu-image {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .special-offer {
+            padding: 20px;
+            margin-bottom: 15px;
+            background-color: #fff9f2;
+            /* Light background for contrast */
+            border: 2px solid #f4e6d4;
+            /* Soft border color */
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            /* Adds a subtle shadow */
+            text-align: center;
+            font-family: 'Louis George Café', sans-serif;
+        }
+
+        .special-offer h3 {
+            font-family: 'Tenor Sans', sans-serif;
+            font-size: 24px;
+            color: #7a6a53;
+            /* Color that complements the offer */
+            margin-bottom: 20px;
+        }
+
+        .special-offer video {
+            width: 100%;
+            /* Makes the video responsive */
+            max-width: 720px;
+            /* Limits maximum width for better appearance */
+            border-radius: 8px;
+            /* Rounds corners for a softer look */
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            /* Adds shadow for depth */
+        }
+
+        .special-offer p {
+            font-family: 'Louis George Café', serif;
+            font-size: 18px;
+            color: #333;
+            /* Darker text color for readability */
+            line-height: 1.6;
+        }
+
+        .special-offer strong {
+            font-family: Louis George Café;
+            /* Sets the font for the paragraph text */
+            font-size: 18px;
+            /* Sets the font size for the paragraph text */
+            color: #7a6a53;
+            /* Highlighted color for emphasis */
+        }
+
+        .updates strong,
+        .featured-menu strong,
+        .special-offer strong {
+            font-family: Louis George Café;
+            /* Sets the font for the paragraph text */
+            font-size: 18px;
+            /* Sets the font size for the paragraph text */
+            color: #4f4138;
+        }
+
+        .offer-image {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        /* Footer section styling */
+        .footer {
+            font-family: Louis George Café;
+            /* Sets the font for the paragraph text */
+            font-size: 18px;
+            /* Sets the font size for the paragraph text */
+            text-align: center;
+        }
+
+        .footer p {
+            font-size: 16px;
+        }
+
+        .footer .social-links {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .footer .social-links li {
+            display: inline;
+        }
+
+        .footer .social-links a {
+            text-decoration: none;
+            color: #7a6a53;
+            font-weight: bold;
+        }
+
+        .footer .social-links a:hover {
+            color: #4f4138;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="newsletter">
+        <header class="header">
+            <img src="../Images/Logo.png" alt="logo">
+            <h2>Your Modern Workspace & Refreshment Café</h2>
+
+        </header>
+
+        <section class="intro">
+            <p>Welcome to the latest edition of the BYD Café newsletter! We’re excited to bring you the latest updates,
+                new menu items, and special offers just for you.</p>
+            <img src="../Images/a-photo-of-a-byd-cafe-located-outside-a-building-t-qMkw1RRbTS6Q4eV5c-q7aw-OKNzD0l_RDSL-j5ZkcRvGQ.jpeg"
+                alt="New Private Workspace" class="featured-image">
+        </section>
+
+        <section class="info-sections">
+            <div class="updates">
+                <h3>Café Updates</h3>
+                <ul>
+                    <li><strong>New Operating Hours:</strong> We’re now open from 7 AM to 7 PM every day to serve you
+                        better.</li>
+                    <li><strong>New Private Workspace:</strong> We’ve added more private bookable working spaces to
+                        accommodate your needs.</li>
+                    <li><strong>Faster Wi-Fi:</strong> Enjoy faster internet speeds while you work or relax at the café.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="news">
+                <h3>Latest News</h3>
+                <ul>
+                    <li><strong>New Loyalty Program:</strong> Earn points with every purchase and enjoy exclusive
+                        rewards. Sign up today at the counter!</li>
+                    <li><strong>Upcoming Events:</strong> Join us for our monthly networking sessions and coding
+                        meetups.</li>
+                    <li><strong>Community Spotlight:</strong> Featuring stories from our loyal customers and the amazing
+                        work they do.</li>
+                </ul>
+            </div>
+        </section>
+
+
+        <section class="featured-menu">
+            <h3>Featured Menu Items</h3>
+            <h4>Check out a few of our latest special to the menu:</h4>
+            <ul>
+                <li><strong>Mango Passion Smoothie:</strong>A tropical blend of mango, passion fruit, and yogurt.</li>
+                <li><strong>Grilled Veggie Quesadilla:</strong>A tortilla filled with grilled veggies and melted cheese.
+                </li>
+                <li><strong>Lavender Shortbread Cookies:</strong>Buttery shortbread cookies infused with lavender.</li>
+            </ul>
+        </section>
+
+        <section class="special-offer">
+            <h3>Special Offer</h3>
+            <video src="../Images/BYDCafeVideo.mp4" controls></video>
+            <p>As a thank you for being a valued customer, enjoy <strong>30% off</strong> your next order! Just mention
+                the code <strong>BYD2024</strong> at checkout. Offer valid until the end of the month.</p>
+        </section>
+
+        <footer class="footer">
+            <p>Stay connected with us on social media:</p>
+            <ul class="social-links">
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Twitter</a></li>
+            </ul>
+            <div class="footer-bottom">
+                <p>&copy; 2024 BYD Café. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

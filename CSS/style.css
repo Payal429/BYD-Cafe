@@ -1,0 +1,445 @@
+/* General body and HTML reset */
+html, body {
+    background-color: #f0ecf8; /* Sets background color */
+    margin: 0; /* Removes default margin */
+    padding: 0; /* Removes default padding */
+    box-sizing: border-box; /* Ensures padding and border are included in the element's total width and height */
+}
+
+/* Header styles */
+header {
+    background: linear-gradient(45deg, #c4b3dd, #9773ce);
+    /* background-image: url('../Images/vecteezy_ai-generated-banners-for-background-with-coffee-and-coffee_26375138.jpeg'); */
+    background-size: cover;
+    background-position: center;
+    padding: 16px 32px;
+    padding: 20px;
+    opacity: 0.9;
+}
+/* Logo container styling */
+.logo {
+    display: flex; /* Uses flexbox layout */
+    align-items: center; /* Centers items vertically */
+    flex-direction: row; /* Keeps logo and heading in a row */
+}
+/* Logo styling */
+.logo img {
+    height: 100px; /* Sets the height of the logo image, keeping aspect ratio */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 2px solid #fff;
+    border-radius: 8px;
+    animation: logoFadeIn 2s ease-in-out;
+    margin-right: 25px; /* Adds space between the logo and heading */
+}
+/* Heading styling */
+.logo h1 {
+    font-family: 'Nexa'; /* Example of a more decorative font */
+    font-weight: bolder;
+    font-size: 2.5rem; /* Adjust font size to fit in one line */
+    color: #2c0707;
+    margin: 0;
+    white-space: nowrap; /* Ensures the heading stays on one line */
+    text-align: left; /* Aligns text to the left within the flexbox */
+}
+@keyframes logoFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+/* Header content styling */
+.header-content {
+    width: 100%; /* Takes full width of the header */
+    text-align: right; /* Aligns the navigation to the right */
+}
+/* Container for logo and header content */
+.header-container {
+    display: flexbox; /* Uses flexbox layout */
+    align-items: baseline; /* Vertically centers items */
+    width: 100%; /* Takes full width of the screen */
+    margin: 0 auto; /* Centers the container horizontally */
+}
+/* Heading styling */
+.logo h1 {
+    font-family: 'Nexa'; /* Example of a more decorative font */
+    font-weight: bolder;
+    font-size: 2.5rem;
+    color: #2c0707;
+    margin: 0;
+    text-align: center; /* Centers the text within its container */
+}
+
+
+/* Navigation menu styles */
+nav {
+    width: 100%; /* Takes full width of the header */
+    display: flex; /* Uses flexbox layout */
+    justify-content: flex-end; /* Aligns navigation items to the right */
+    font-family: 'Coco Gothic', sans-serif; /* Sets the font for navigation text */
+    font-size: 18px; /* Sets the font size for navigation text */
+}
+
+nav ul {
+    list-style: none; /* Removes default bullet points */
+    padding: 0; /* Removes default padding */
+    margin: 0; /* Removes default margin */
+    display: flex; /* Uses flexbox layout for list items */
+}
+
+nav ul li {
+    margin: 0 16px; /* Adds 16px margin on left and right of each list item */
+}
+
+nav ul li a {
+    color: #2c0707; /* Sets the text color of the links */
+    text-decoration: none; /* Removes underline from links */
+    font-size: 16px; /* Sets the font size of the links */
+}
+
+nav ul li a:hover {
+    font-weight: bold; /* Bolds the text when hovered */
+}
+
+/* Main content section styling */
+.section {
+    padding: 40px; /* Adds padding inside the section */
+    text-align: center; /* Centers text inside the section */
+}
+.header-banner {
+    background-image: url('../Images//cup-coffee-with-roasted-coffee-beans.jpg');    
+    background-size: cover;
+    background-position: center;
+    height: 350px; /* Adjust height as needed */
+    color: white; /* Text color */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    opacity: 0.9;
+}
+
+
+/* About section styling */
+#about {
+    display: flex; /* Uses flexbox layout */
+    align-items: center; /* Vertically centers items */
+    padding: 20px; /* Adds padding inside the section */
+    margin: 20px 0; /* Adds margin at the top and bottom */
+    border-radius: 5px; /* Rounds the corners of the section */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow for a raised effect */
+    background-color: #f1ede8; /* Sets a light beige background color */
+}
+
+#about img {
+    max-width: 40%; /* Sets a maximum width of 40% for the image */
+    height: auto; /* Maintains the aspect ratio of the image */
+    border-radius: 5px; /* Rounds the corners of the image */
+    margin-right: 20px; /* Adds space to the right of the image */
+}
+
+/* About section text styling */
+.about-text {
+    flex: 1; /* Takes up the remaining space in the flex container */
+}
+
+#about h2 {
+    font-family: 'Tenor Sans'; /* Sets the font for the heading */
+    font-size: 30px; /* Sets the font size for the heading */
+}
+
+#about p {
+    flex: 1; /* Takes up the remaining space in the flex container */
+    padding: 10px; /* Adds padding inside the paragraph */
+    text-align: center; /* Centers the text */
+    font-family: Louis George Café; /* Sets the font for the paragraph text */
+    font-size: 18px; /* Sets the font size for the paragraph text */
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    #about {
+        flex-direction: column; /* Stacks elements vertically */
+        text-align: center; /* Centers text */
+    }
+
+    #about img {
+        max-width: 100%; /* Sets image to full width */
+        margin: 0 0 20px 0; /* Adds margin below the image */
+    }
+
+    .about-text {
+        text-align: left; /* Aligns text to the left */
+    }
+}
+
+
+.reservation-form {
+    background-color: #f8f8f8;
+    border: 2px solid #c4bd97;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+
+.reservation-form form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.form-group-reservation {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin: 0 15px;  /* Adjusts space between form groups */
+}
+
+.form-group-reservation label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-family: Tenor Sans;
+}
+
+.form-group-reservation input, .form-group-reservation select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+    font-family: Louis George Café;
+}
+
+.form-group-reservation button {
+    padding: 12px 20px;
+    background-color: #ebd4da;
+    border: 2px solid #c4bd97;
+    color: #4f4138;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    height: 75px;
+    font-family: Tenor Sans;
+    font-weight: bold;
+}
+
+.form-group button:hover {
+    background-color: #c4b3dd;
+}
+
+@media screen and (max-width: 768px) {
+    form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .form-group {
+        margin-bottom: 15px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+
+
+#services {
+    display: flex; /* Aligns the image and text side by side */
+    justify-content: space-between; /* Adds space between text and image */
+    align-items: center; /* Centers items vertically */
+    padding: 20px; /* Adds padding inside the section */
+    margin: 20px 0; /* Adds margin at the top and bottom */
+    background-color: #f1ede8; /* Sets a light beige background color */
+    border-radius: 5px; /* Rounds the corners of the section */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow for a raised effect */
+    text-align: center; /* Centers the text */
+}
+
+#services img {
+    max-width: 40%; /* Sets a maximum width for the main image */
+    height: auto; /* Maintains the aspect ratio of the image */
+    border-radius: 5px; /* Rounds the corners of the image */
+    margin-left: 20px; /* Adds space between the text and image */
+}
+
+.service-text {
+    flex: 1; /* Allows the text section to take up the remaining space */
+}
+
+#services h2 {
+    font-family: 'Tenor Sans'; /* Sets the font for the heading */
+    font-size: 30px; /* Sets the font size for the heading */
+    text-align: center; /* Centers the heading */
+}
+
+#services p {
+    padding: 10px 0; /* Adds padding inside the paragraph */
+    text-align: center; /* Centers the paragraph text */
+    font-family: 'Louis George Café'; /* Sets the font for the paragraph text */
+    font-size: 18px; /* Sets the font size for the paragraph text */
+}
+
+/* Styling for mini pictures below the text */
+.mini-pictures {
+    display: flex; /* Aligns the mini pictures in a row */
+    justify-content: center; /* Centers the mini pictures */
+    margin-top: 20px; /* Adds margin above the mini pictures */
+}
+
+.mini-pictures img {
+    width: 15%; /* Sets a maximum width for the mini pictures */
+    height: auto; /* Maintains the aspect ratio of the mini pictures */
+    margin-right: 10px; /* Adds space between the mini pictures */
+    border-radius: 5px; /* Rounds the corners of the mini pictures */
+}
+
+.mini-pictures img:last-child {
+    margin-right: 0; /* Removes the margin from the last mini picture */
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    #services {
+        flex-direction: column; /* Stacks the image below the text on smaller screens */
+        text-align: center; /* Centers text on smaller screens */
+    }
+
+    #services img {
+        max-width: 100%; /* Sets image to full width on smaller screens */
+        margin-left: 0; /* Removes left margin on smaller screens */
+        margin-top: 20px; /* Adds margin at the top on smaller screens */
+    }
+
+    .service-text {
+        text-align: center; /* Centers text on smaller screens */
+    }
+
+    .mini-pictures {
+        justify-content: center; /* Centers mini pictures on smaller screens */
+    }
+
+    .mini-pictures img {
+        max-width: 100px; /* Sets a maximum width for the mini pictures on smaller screens */
+        margin-right: 5px; /* Reduces the margin between mini pictures */
+    }
+}
+
+.banner {
+    background-image: url('../Images/Brown\ Gradient\ Elegant\ Coffee\ Shop\ Banner.png');    
+    background-size: contain;
+    background-repeat: no-repeat; 
+    background-position: center;
+    width: 100%;
+    height: 468px;
+    color: white; /* Text color */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+
+footer {
+    background: linear-gradient(45deg, #9773ce, #c4b3dd);
+    color: #4f4138;
+    padding: 20px;
+    font-family: Louis George Café ;
+    text-align: center;
+}
+footer h3{
+    font-family: Tenor Sans;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 0 auto;
+
+}
+.footer-logo{
+    margin: 10px;
+    flex: 1;
+}
+
+.footer-logo img {    
+    width: 150px;
+    height: auto;
+}
+
+.footer-links, .footer-contact, .footer-social-media {
+    flex: 1;
+    margin: 10px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin: 5px 0;
+}
+
+.footer-links a {
+    color: #402620;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-contact a {
+    color: #402620;
+    text-decoration: none;
+}
+
+.footer-contact a:hover {
+    text-decoration: underline;
+}
+
+.footer-social-media a {
+    margin: 0 10px;
+    display: inline-block;
+}
+
+.footer-social-media img {
+    width: 24px;
+    height: 24px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 10px;
+}
+.footer-social-media h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.footer-social-media a {
+    color: #2c0707;
+    font-size: 24px;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-social-media a:hover {
+    color: #402620; /* Light color for hover effect */
+}

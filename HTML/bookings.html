@@ -1,0 +1,254 @@
+<!-- Payal.S.Morar -->
+<!-- Student Number: 23301266 -->
+<!-- Date: 2021-09-24 -->
+<!-- 2. Additional Page -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BYD Café | Homepage</title>
+    <link rel="icon" href="../Images/coffeeIcon.png" type="image/icon type">
+    <link rel="stylesheet" href="../CSS/style.css">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inconsolata">
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/louis-george-cafe">
+    <link rel="stylesheet" href='https://fonts.googleapis.com/css?family=Tenor Sans'>
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/coco-gothic">
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/futura-std-4">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        main {
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            /* Adds a subtle shadow for a raised effect */
+            background-image: url('../Images/cup-coffee-table-front-street-with-city-lights-background.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Center the h2 element */
+        #BookingPage {
+            font-family: 'Tenor Sans';
+            /* Sets the font for the heading */
+            font-size: 30px;
+            /* Sets the font size for the heading */
+            font-weight: bolder;
+            color: white;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .booking-form {
+            background-color: #ebd4da;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            max-width: 650px;
+            margin: 0 auto;
+            padding: 20px;
+            font-family: Louis George Café;
+            font-size: 18px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .form-group input {
+            font-family: Louis George Café;
+            font-size: 18px;
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+
+        .booking-form h2 {
+            text-align: center;
+            color: #6d4c41;
+        }
+
+        .booking-form label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .booking-form input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .booking-form button {
+            background-color: #6d4c41;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            font-family: Louis George Café;
+            font-size: 18px;
+        }
+
+        .booking-form button:hover {
+            background-color: #5a3e2e;
+        }
+
+        #confirmationMessage {
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header section with logo and navigation menu -->
+    <header>
+        <div class="header-container">
+            <!-- Logo and site title -->
+            <div class="logo">
+                <img src="../Images/Logo.png" alt="BYD Café Logo">
+                <h1>Brew Your Day Café</h1>
+            </div>
+            <div class="header-content">
+                <!-- Navigation menu -->
+                <nav>
+                    <ul>
+                        <li><a href="../HTML/index.html">Home <span><i class="fa fa-home"></i></span></a></li>
+                        <li><a href="../HTML/Product.html">Products <span><i class="fa fa-coffee"></i></span></a></li>
+                        <li><a href="../HTML/service.html">Services <span><i class="fa fa-briefcase"></i></span></a>
+                        </li>
+                        <li><a href="../HTML/Contact.html">Contact <span><i class="fa fa-envelope"></i></span></a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main content section -->
+    <main>
+        <h2 id="BookingPage">Book Your Table at BYD MobiTech Café</h2>
+        <section class="booking-form">
+            <h2>Workspace Reservation Form</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Date:</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Time:</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="people">Number of People:</label>
+                    <input type="number" id="people" name="people" min="1" max="20" required>
+                </div>
+
+                <button type="submit">Submit Booking</button>
+                <p id="confirmationMessage" style="display:none; color: green;"></p>
+            </form>
+        </section>
+    </main>
+
+<!-- Footer Section -->
+<footer>
+    <div class="footer-container">
+        <!-- Footer logo -->
+        <div class="footer-logo">
+            <img src="../Images/Logo.png" alt="BYD Café Logo">
+        </div>
+        <!-- Footer logo -->
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="../HTML/index.html">Home</a></li>
+                <li><a href="../HTML/Product.html">Products</a></li>
+                <li><a href="../HTML/service.html">Services</a></li>
+                <li><a href="../HTML/Contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+        <!-- Contact Section -->
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>123 Brew St, Bellville, SA</p>
+            <p>Email: <a href="mailto:info@bydcafe.co.za">info@bydcafe.co.za</a></p>
+            <p>Phone: <a href="tel:+27123456789">+27 12 345 6789</a></p>
+        </div>
+        <div class="footer-social-media">
+            <h3>Follow Us</h3>
+            <a href="#" class="fa fa-facebook" aria-label="Facebook"></a>
+            <a href="#" class="fa fa-twitter" aria-label="Twitter"></a>
+            <a href="#" class="fa fa-instagram" aria-label="Instagram"></a>
+            <a href="#" class="fa fa-linkedin" aria-label="LinkedIn"></a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2024 BYD Café. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const bookingForm = document.getElementById('bookingForm');
+        const confirmationMessage = document.getElementById('confirmationMessage');
+
+        bookingForm.addEventListener('submit', function (event) {
+            event.preventDefault(); // Prevent the form from submitting the traditional way
+
+            // Basic form validation (in addition to HTML5 required attributes)
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const date = document.getElementById('date').value.trim();
+            const time = document.getElementById('time').value.trim();
+            const people = document.getElementById('people').value.trim();
+
+            if (!name || !email || !phone || !date || !time || !people) {
+                alert('Please fill out all fields.');
+                return;
+            }
+
+            // For now, we will just show a confirmation message
+            confirmationMessage.textContent = `Thank you, ${name}! Your reservation for ${people} people on ${date} at ${time} has been received.`;
+            confirmationMessage.style.display = 'block';
+
+            // Reset the form
+            bookingForm.reset();
+        });
+
+        // Optional: Set minimum date to today
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('date').setAttribute('min', today);
+    });
+</script>
+
+</html>

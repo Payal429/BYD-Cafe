@@ -1,0 +1,165 @@
+main{
+    padding: 0 10px;
+}
+section{
+    margin: 10px auto;
+    max-width: 1200px;
+    padding: 40px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.contact-info{
+    background-color: #f1ede8; /* Sets a light beige background color */
+}
+.contact-section{
+    background-color: #f4ece2; /* Sets background color */
+    padding: 40px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+.container {
+    display: flex;
+    height: auto;
+}
+
+.left-side {
+    flex: 1;
+    background: url('../Images/cup-coffee-table-front-street-with-city-lights-background.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    border-radius: 10px;
+}
+
+.contact-info {
+    background: rgba(0, 0, 0, 0.8);
+    color: #f1ede8;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 500px;
+}
+
+.right-side {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4ece2;
+}
+
+.form-container {
+    background: #f1ede8;
+    border: 5px dashed #c4bd97;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    max-width: 500px;
+}
+.form-group{
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column; /*Ensure the labels and inputs are stacked*/
+}
+.form-container label{
+    display: block;
+    margin-bottom: 8px;
+}
+.form-container input, .contact-form textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #4f4138;
+    box-sizing: border-box;
+    font-family: Louis George Café;
+    font-size: 16px;
+}
+.form-container button{
+    background-color: #c4b3dd;
+    color: #4f4138;
+    padding: 10px 20px;
+    border: 2px solid #bfa9e0;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.form-container button:hover{
+    background-color: #ebd4da;
+    border: 2px solid #e9c5ce;
+}
+.form-container{
+    margin-top: 20px;
+    font-family: Louis George Café;
+    font-size: 16px;
+}
+
+.contact-section h2, .location h2, .bookings h2, .social-media h2, .feedback h2{
+    font-family: 'Tenor Sans'; /* Sets the font for the heading */
+    font-size: 30px; /* Sets the font size for the heading */
+    margin-bottom: 15px;
+    text-align: center;
+}
+.contact-info p, .location p, .bookings p, .social-media p, .feedback p{
+    text-align: center; /* Centers the text */
+    font-family: Louis George Café; /* Sets the font for the paragraph text */
+    font-size: 16px; /* Sets the font size for the paragraph text */
+    line-height: 1.5;
+}
+.contact-info a, .location a, .bookings a, .social-media a, .feedback a{
+    color: #c4bd97;
+    text-decoration: none;
+    font-weight: bold;
+}
+.contact-info a:hover, .location a:hover, .bookings a:hover, .social-media a:hover, .feedback a:hover{
+    color: #c49f73;
+    text-decoration: underline;
+}
+
+.location, .feedback{
+    background: #f1ede8;
+    font-family: Louis George Café; /* Sets the font for the paragraph text */
+}
+
+.social{
+    background-color: #f4ece2;
+}
+.social-container{
+    display: flex;
+    height: auto;
+}
+
+.left-bookings {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #c4b3dd; 
+    margin: 5px;
+    border: 3px solid #e9c5ce ;
+    border-radius: 10px;
+}
+
+.bookings a, .social-media a{
+    color: #4f4138;
+    text-decoration: none;
+}
+.bookings a:hover, .social-media a:hover{
+    color: rgb(154, 125, 108) ;
+}
+.right-social {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ebd4da;
+    margin: 5px;
+    border: 3px solid #c4b3dd;
+    border-radius: 10px;
+}
+

@@ -1,0 +1,383 @@
+<!-- Payal.S.Morar -->
+<!-- Student Number: 23301266 -->
+<!-- Date: 2021-09-24 -->
+<!-- Product Page -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BYD Café | Products</title>
+    <link rel="icon" href="../Images/coffeeIcon.png" type="image/icon type">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/product.css">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inconsolata">
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/louis-george-cafe">
+    <link rel="stylesheet" href='https://fonts.googleapis.com/css?family=Tenor Sans'>
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/coco-gothic">
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/futura-std-4">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <!-- Header section with logo and navigation menu -->
+    <header>
+        <div class="header-container">
+            <!-- Logo and site title -->
+            <div class="logo">
+                <img src="../Images/Logo.png" alt="BYD Café Logo">
+                <h1>Brew Your Day Café</h1>
+            </div>
+            <div class="header-content">
+                <!-- Navigation menu -->
+                <nav>
+                    <ul>
+                        <li><a href="../HTML/index.html">Home <span><i class="fa fa-home"></i></span></a></li>
+                        <li><a href="../HTML/Product.html">Products <span><i class="fa fa-coffee"></i></span></a></li>
+                        <li><a href="../HTML/service.html">Services <span><i class="fa fa-briefcase"></i></span></a>
+                        </li>
+                        <li><a href="../HTML/Contact.html">Contact <span><i class="fa fa-envelope"></i></span></a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+ 
+    <!-- Main content section -->
+    <main>
+        <div class="menu-background">
+            <h2>Our Café Menu</h2>
+            <section id="menu" class="section">
+                <div class="menu-tabs">
+                    <button class="tab active" onclick="showMenu('drinks')">DRINKS</button>
+                    <button class="tab" onclick="showMenu('milkshakes')">MILKSHAKES</button>
+                    <button class="tab" onclick="showMenu('mains')">MAINS</button>
+                    <button class="tab" onclick="showMenu('desserts')">DESSERTS</button>
+                    <button class="tab" onclick="showMenu('snacks')">SNACKS</button>
+                </div>
+                <div id="drinks" class="menu-content active">
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Espresso</h3>
+                            <p>Rich and creamy single shot of espresso.</p>
+                        </div>
+                        <span class="price">R20</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Americano</h3>
+                            <p>A smooth blend of espresso and hot water.</p>
+                        </div>
+                        <span class="price">R25</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Cappuccino</h3>
+                            <p>Espresso with steamed milk foam and a sprinkle of cocoa.</p>
+                        </div>
+                        <span class="price">R30</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Latte</h3>
+                            <p>Creamy steamed milk over a shot of espresso.</p>
+                        </div>
+                        <span class="price">R30</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Mocha</h3>
+                            <p>Espresso, chocolate, and steamed milk topped with whipped cream.</p>
+                        </div>
+                        <span class="price">R32</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Herbal Tea Selection</h3>
+                            <p>A variety of calming herbal teas to suit your mood.</p>
+                        </div>
+                        <span class="price">R22</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Hot Chocolate</h3>
+                            <p>Creamy chocolate drink topped with whipped cream and marshmallows.</p>
+                        </div>
+                        <span class="price">R32</span>
+                    </div>
+                </div>
+                <div id="milkshakes" class="menu-content">
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Berry Blast Milkshake</h3>
+                            <p>A blend of mixed berries, yogurt, and honey.</p>
+                        </div>
+                        <span class="price">R40</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Tropical Paradise Milkshake</h3>
+                            <p>Mango, pineapple, and coconut milk blended to perfection.</p>
+                        </div>
+                        <span class="price">R42</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Vanilla Milkshake</h3>
+                            <p>Classic vanilla ice cream blended with milk and vanilla extract.</p>
+                        </div>
+                        <span class="price">R30</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Chocolate Milkshake</h3>
+                            <p>Creamy chocolate ice cream blended with milk and chocolate syrup.</p>
+                        </div>
+                        <span class="price">R37</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Strawberry Milkshake</h3>
+                            <p>Fresh strawberries blended with vanilla ice cream and milk.</p>
+                        </div>
+                        <span class="price">R40</span>
+                    </div>
+                </div>
+
+                <div id="mains" class="menu-content">
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Grilled Chicken Sandwich</h3>
+                            <p>Marinated grilled chicken breast, lettuce, tomato, and mayo on a fresh bun.</p>
+                        </div>
+                        <span class="price">R55</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Vegetarian Wrap</h3>
+                            <p>Grilled vegetables, hummus, and fresh greens wrapped in a soft tortilla.</p>
+                        </div>
+                        <span class="price">R50</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Margherita Pizza</h3>
+                            <p>Thin crust pizza topped with fresh tomato, mozzarella, and basil.</p>
+                        </div>
+                        <span class="price">R70</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Chicken Caesar Salad</h3>
+                            <p>Crisp romaine lettuce, grilled chicken, croutons, and Caesar dressing.</p>
+                        </div>
+                        <span class="price">R60</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Penne Arrabbiata</h3>
+                            <p>Pasta in a spicy tomato sauce with fresh basil and parmesan.</p>
+                        </div>
+                        <span class="price">R65</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Grilled Salmon Bowl</h3>
+                            <p>Grilled salmon served with quinoa, avocado, and a citrus dressing.</p>
+                        </div>
+                        <span class="price">R85</span>
+                    </div>
+                </div>
+                <div id="desserts" class="menu-content">
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Chocolate Brownie </h3>
+                            <p>Rich, fudgy brownie served warm with a scoop of vanilla ice cream.</p>
+                        </div>
+                        <span class="price">R25</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Cheesecake</h3>
+                            <p>Creamy cheesecake with a buttery crust, available in various flavors.</p>
+                        </div>
+                        <span class="price">R35</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Banoffee Pie</h3>
+                            <p>A delicious pie with layers of banana, toffee, and whipped cream.</p>
+                        </div>
+                        <span class="price">R25</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Tiramisu</h3>
+                            <p>Classic Italian dessert with layers of coffee-soaked ladyfingers and mascarpone cream.
+                            </p>
+                        </div>
+                        <span class="price">R45</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Red Velvet Cake</h3>
+                            <p>Moist red velvet cake with cream cheese frosting.</p>
+                        </div>
+                        <span class="price">R40</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Lemon Meringue Tart</h3>
+                            <p>A tangy lemon tart topped with light meringue.</p>
+                        </div>
+                        <span class="price">R40</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Fruit Salad</h3>
+                            <p>A mix of fresh seasonal fruits.</p>
+                        </div>
+                        <span class="price">R30</span>
+                    </div>
+                </div>
+
+                <div id="snacks" class="menu-content">
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Crispy Fries</h3>
+                            <p>Golden fries served with a side of ketchup or mayo.</p>
+                        </div>
+                        <span class="price">R25</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Mozzarella Sticks </h3>
+                            <p>Breaded mozzarella sticks served with marinara sauce.</p>
+                        </div>
+                        <span class="price">R35</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Garlic Bread</h3>
+                            <p>Toasted baguette slices brushed with garlic butter.</p>
+                        </div>
+                        <span class="price">R28</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Hummus & Pita </h3>
+                            <p>Creamy hummus served with warm pita bread.</p>
+                        </div>
+                        <span class="price">R30</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-details">
+                            <h3>Chicken Wings</h3>
+                            <p>Spicy or BBQ wings served with ranch dipping sauce.</p>
+                        </div>
+                        <span class="price">R40</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section class="menu-images">
+            <h2>Featured Products</h2>
+            <div class="image-gallery">
+                <div class="gallery-item">
+                    <img src="../Images/expresso.jpg" alt="Espresso">
+                    <p>Espresso - Rich and creamy single shot of espresso.</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="../Images/Latte.jpg" alt="Latte">
+                    <p>Latte - Creamy steamed milk over a shot of espresso.</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="../Images/berryMilkshake.jpg" alt="Milkshake">
+                    <p>Milkshake - Berry Blast Milkshake - A blend of mixed berries, yogurt, and honey.</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="../Images/pizza.jpg" alt="Margherita Pizza">
+                    <p>Margherita Pizza - Thin crust pizza topped with fresh tomato, mozzarella, and basil.</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="../Images/brownie.jpg" alt="Dessert">
+                    <p>Chocolate Brownie - Rich, fudgy brownie served warm with a scoop of vanilla ice cream.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <!-- Footer logo -->
+            <div class="footer-logo">
+                <img src="../Images/Logo.png" alt="BYD Café Logo">
+            </div>
+            <!-- Footer logo -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../HTML/index.html">Home</a></li>
+                    <li><a href="../HTML/Product.html">Products</a></li>
+                    <li><a href="../HTML/service.html">Services</a></li>
+                    <li><a href="../HTML/Contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <!-- Contact Section -->
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>123 Brew St, Bellville, SA</p>
+                <p>Email: <a href="mailto:info@bydcafe.co.za">info@bydcafe.co.za</a></p>
+                <p>Phone: <a href="tel:+27123456789">+27 12 345 6789</a></p>
+            </div>
+            <div class="footer-social-media">
+                <h3>Follow Us</h3>
+                <a href="#" class="fa fa-facebook" aria-label="Facebook"></a>
+                <a href="#" class="fa fa-twitter" aria-label="Twitter"></a>
+                <a href="#" class="fa fa-instagram" aria-label="Instagram"></a>
+                <a href="#" class="fa fa-linkedin" aria-label="LinkedIn"></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 BYD Café. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+<script>
+    // Menu Javascript code 
+    function showMenu(menuType) {
+        const tabs = document.querySelectorAll('.tab');
+        const contents = document.querySelectorAll('.menu-content');
+
+        tabs.forEach(tab => {
+            if (tab.textContent.toUpperCase() === menuType.toUpperCase()) {
+                tab.classList.add('active');
+            } else {
+                tab.classList.remove('active');
+            }
+        });
+
+        contents.forEach(content => {
+            if (content.id === menuType.toLowerCase()) {
+                content.classList.add('active');
+            } else {
+                content.classList.remove('active');
+            }
+        });
+    }
+
+    // Initially show the "DRINKS" tab
+    document.addEventListener('DOMContentLoaded', () => {
+        showMenu('drinks');
+    });
+
+</script>
+
+</html>

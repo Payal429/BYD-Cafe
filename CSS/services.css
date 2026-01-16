@@ -1,0 +1,137 @@
+.service-section {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    padding: 20px;
+}
+/* Heading Styles */
+#services-section h2 {
+    font-family: 'Tenor Sans', sans-serif;
+    font-size: 30px;
+    color: black;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Paragraph Styles */
+#services-section p {
+    font-size: 18px;
+    color: #402620;
+    text-align: center;
+    margin-bottom: 40px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: Louis George Café ;
+}
+/* Service Block Styles */
+#spaceone {
+    background-color: #f4ece2;
+    border-left: 5px solid #6b3f95;
+}
+#spacetwo {
+    background-color: #f1ede8;
+    border-left: 5px solid #953f77;
+}
+.service-space {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    transition: transform 0.3s ease-in-out;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Slight shadow for a modern look */
+    text-align: center;
+}
+/* Service content layout */
+.service-content {
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+
+/* Service images layout */
+.service-images {
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row; /* Images aligned in a row */
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Add space between images */
+    max-width: 450px;
+    padding-right: 20px;
+}
+
+
+/* Style for the service icons */
+.service-icon {
+    width: 100%; /* Images take full width of their container */
+    height: auto; /* Maintain aspect ratio */
+    margin-bottom: 15px;
+    border-radius: 8px; /* Round the corners for a modern look */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* Add more prominent shadow */
+}
+
+.service-space:hover {
+    transform: translateY(-5px);
+}
+
+/* Service Heading Styles */
+.service-space h2 {
+    font-family: 'Tenor Sans', sans-serif;
+    font-size: 30px;
+    color: #6b3f95;
+    margin-bottom: 20px;
+    text-align: center; /* Center the heading */
+}
+
+/* Service List Styles */
+.service-space ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    flex: 2;
+    text-align: center;
+    font-family: Louis George Café;
+}
+
+.service-space ul li {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #4f4138;
+    text-align: center;
+}
+
+.service-space ul li strong {
+    color: #402620;
+    font-weight: bold;
+}
+.newsletter-link {
+    color: #4f4138; /* Change this to match your design */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.newsletter-link:hover {
+    text-decoration: underline;
+}
+
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    main {
+        padding: 20px;
+    }
+
+    #services-section h2 {
+        font-size: 2rem;
+    }
+
+    .service-space h2 {
+        font-size: 1.75rem;
+    }
+
+    .service-space ul li {
+        font-size: 1rem;
+    }
+}
